@@ -74,8 +74,8 @@ case 'high-low':
 
   // apply filter when category or subcategory changes
   useEffect(() => {
-    applyFilter();   // ✅ call the function
-  }, [category, subCategory,search,showSearch])
+    applyFilter();   //  call the function
+  }, [category, subCategory,search,showSearch,products])
 
   useEffect(()=>{
 sortProduct();
